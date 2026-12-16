@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+  </defs>
+  
+  <!-- App Background with Rounded Corners -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  
+  <!-- Subtle Glow Effect -->
+  <circle cx="390" cy="120" r="140" fill="url(#accent)" opacity="0.18" filter="blur(30px)" />
+  
+  <!-- Document / Invoice Base Shape -->
+  <rect x="116" y="96" width="280" height="340" rx="28" fill="url(#paper)" stroke="#e2e8f0" stroke-width="4" />
+  
+  <!-- Invoice Header Bar -->
+  <path d="M116 124 C116 108.5 128.5 96 144 96 L368 96 C383.5 96 396 108.5 396 124 L396 168 L116 168 Z" fill="url(#accent)" />
+  
+  <!-- Header Text Lines / Symbol -->
+  <circle cx="160" cy="132" r="12" fill="#ffffff" />
+  <rect x="188" y="126" width="100" height="12" rx="6" fill="#ffffff" opacity="0.9" />
+  <rect x="332" y="126" width="36" height="12" rx="6" fill="#ffffff" opacity="0.8" />
+  
+  <!-- Document Lines -->
+  <rect x="156" y="200" width="200" height="14" rx="7" fill="#0f172a" />
+  <rect x="156" y="232" width="140" height="10" rx="5" fill="#94a3b8" />
+  
+  <!-- Table Mock Lines -->
+  <line x1="156" y1="264" x2="356" y2="264" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="4 4" />
+  <rect x="156" y="280" width="90" height="10" rx="5" fill="#64748b" />
+  <rect x="306" y="280" width="50" height="10" rx="5" fill="#0f172a" />
+  
+  <rect x="156" y="306" width="110" height="10" rx="5" fill="#64748b" />
+  <rect x="306" y="306" width="50" height="10" rx="5" fill="#0f172a" />
+  
+  <!-- Total Card / Stamp -->
+  <rect x="146" y="348" width="220" height="52" rx="14" fill="#0f172a" />
+  <text x="166" y="378" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="1">TOTAL</text>
+  <text x="346" y="380" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="900" text-anchor="end">IDR</text>
+</svg>
